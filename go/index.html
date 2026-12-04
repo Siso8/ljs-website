@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>LJ's Burger &amp; Hot Chicken</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>
+/* One QR for every print. Where it sends people depends on the date:
+   - before LJ's opens: the sign-up on the homepage (become a member, 20% off the first order)
+   - from opening day: the LJ's app on the web (menu, order ahead, join, points)
+   To change a destination or the opening time, edit the three lines below. */
+var OPENING_AT = Date.UTC(2027, 0, 13, 22, 0);   // 14 Jan 2027, midnight Alexandria time
+var BEFORE = '/#join';
+var AFTER = '/app/';
+(function () {
+  var q = new URLSearchParams(location.search), src = (q.get('s') || 'qr').replace(/[^a-z0-9_-]/gi, '').slice(0, 30);
+  var to = Date.now() < OPENING_AT ? BEFORE : AFTER;
+  try { sessionStorage.setItem('lj-qr', src); } catch (e) {}
+  location.replace(to.indexOf('#') < 0 ? to + '?from=' + src : to);
+})();
+</script>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#F04E23;color:#F4EBD9;font:600 17px/1.4 system-ui,-apple-system,sans-serif;text-align:center}
+a{color:#F4EBD9}
+</style>
+</head>
+<body>
+<p>Taking you to LJ's…<br><a href="/#join">Join LJ's Club</a> · <a href="/app/">Open the menu</a></p>
+</body>
+</html>
