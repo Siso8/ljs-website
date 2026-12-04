@@ -7,18 +7,28 @@
 <title>LJ's Burger &amp; Hot Chicken</title>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <script>
-/* One QR for every print. Where it sends people depends on the date:
-   - before LJ's opens: the sign-up on the homepage (become a member, 20% off the first order)
-   - from opening day: the LJ's app on the web (menu, order ahead, join, points)
-   To change a destination or the opening time, edit the three lines below. */
+/* One QR for every print. Where it sends people:
+   1. In the restaurant (table tents, tray liners): always the web app, so people can order straight away, no download.
+   2. Everywhere else, once the apps are in the stores: iPhone -> App Store, Android -> Google Play.
+   3. Otherwise by date: before opening -> the sign-up on the homepage; from opening day -> the web app.
+   To switch the stores on, paste the store links below (leave '' while the app isn't public). */
 var OPENING_AT = Date.UTC(2027, 0, 13, 22, 0);   // 14 Jan 2027, midnight Alexandria time
 var BEFORE = '/#join';
 var AFTER = '/app/';
+var APP_STORE = '';     // e.g. 'https://apps.apple.com/app/id6836415769' once the iPhone app is public
+var PLAY_STORE = '';    // e.g. 'https://play.google.com/store/apps/details?id=...' once the Android app is public
+var IN_STORE = ['table-tent', 'tray-liner'];   // these always open the web app
 (function () {
   var q = new URLSearchParams(location.search), src = (q.get('s') || 'qr').replace(/[^a-z0-9_-]/gi, '').slice(0, 30);
+  var ua = navigator.userAgent || '';
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var android = /Android/i.test(ua);
   var to = Date.now() < OPENING_AT ? BEFORE : AFTER;
+  if (IN_STORE.indexOf(src) >= 0) to = AFTER;
+  else if (ios && APP_STORE) to = APP_STORE;
+  else if (android && PLAY_STORE) to = PLAY_STORE;
   try { sessionStorage.setItem('lj-qr', src); } catch (e) {}
-  location.replace(to.indexOf('#') < 0 ? to + '?from=' + src : to);
+  location.replace(/^https?:/.test(to) || to.indexOf('#') >= 0 ? to : to + '?from=' + src);
 })();
 </script>
 <style>
