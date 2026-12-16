@@ -245,6 +245,8 @@ img,svg,video{-webkit-user-drag:none;user-drag:none}
 /* /join page */
 .jpitch{padding-top:calc(var(--hh) + 22px)!important;padding-bottom:6px!important}
 .jpitch h1{margin-bottom:6px}
+.hiresec{padding-top:6px!important;padding-bottom:10px!important}
+.hire-inline{margin:0 auto;box-shadow:0 14px 40px rgba(0,0,0,.25);animation:none;max-height:none;overflow:visible}
 .hirestrip{display:flex;align-items:center;gap:12px;width:calc(100% - 32px);max-width:640px;margin:8px auto 28px;padding:14px 18px;border-radius:18px;background:var(--char);color:var(--cream);text-align:start;font:inherit;cursor:pointer}
 .hirestrip .hs{flex:1;display:flex;flex-direction:column;gap:3px}
 .hirestrip b{font-family:var(--disp);font-weight:400;font-size:17px;letter-spacing:.3px}
@@ -302,6 +304,18 @@ img,svg,video{-webkit-user-drag:none;user-drag:none}
   </div>
 </section>
 
+<section class="sec hiresec">
+  <div class="wrap"><div class="hire-card hire-inline" dir="ltr">
+    <img src="/img/hiring.jpg" width="1000" height="779" alt="LJ's team in uniform" loading="lazy">
+    <div class="hire-body">
+      <div class="hire-tag">WE'RE HIRING · بنوظّف</div>
+      <div class="hire-en">JOIN OUR TEAM NOW<small>HIRING ALL POSITIONS</small></div>
+      <div class="hire-ar" lang="ar">انضم لفريقنا دلوقتي!&rlm;<small>بنوظّف في كل الوظائف</small></div>
+      <a class="hire-go" href="mailto:said@ljsburger.com?subject=Job%20application%20%E2%80%94%20LJ's%20Alexandria">Apply now — email us<span lang="ar">قدّم دلوقتي — ابعتلنا إيميل</span></a>
+    </div>
+  </div></div>
+</section>
+
 <section class="sec tight">
   <div class="wrap">
     <div class="founding">
@@ -315,7 +329,7 @@ img,svg,video{-webkit-user-drag:none;user-drag:none}
 
 
 
-<button class="hirestrip" type="button" id="hireStrip" dir="ltr"><span class="hs"><b>WE'RE HIRING · <span lang="ar">بنوظّف</span></b><small>All positions · <span lang="ar">كل الوظائف</span> · Apply</small></span><i>→</i></button>
+
 <footer>
   <div class="wrap">
     <div class="word"><svg viewBox="0 0 200 128" fill="currentColor" role="img" aria-label="LJ's"><use href="#tmMini"/></svg></div>
@@ -441,7 +455,10 @@ document.getElementById('joinForm').addEventListener('submit', async function(e)
   var errBox = document.getElementById('formErr');
   errBox.style.display = 'none';
   var name = document.getElementById('fname').value.trim();
-  var phone = document.getElementById('fphone').value.trim();
+  /* PHONEFIX_17DEC */
+  var phone = document.getElementById('fphone').value.trim().replace(/[\s().-]/g, '');
+  if (/^00[1-9]/.test(phone)) phone = '+' + phone.slice(2);                                  // 00971... -> +971...
+  else if (phone.charAt(0) !== '+' && !/^(0020|20|0)?1[0125]\d{8}$/.test(phone) && /^[1-9]\d{10,14}$/.test(phone)) phone = '+' + phone;   // 971585... -> +971585...
   var dd = document.getElementById('fbd').value, mm = document.getElementById('fbm').value, yy = document.getElementById('fby').value;
   var bday = (dd && mm && yy) ? yy + '-' + ('0' + mm).slice(-2) + '-' + ('0' + dd).slice(-2) : '';
   if (!name || !phone || !bday) return;
@@ -453,16 +470,21 @@ document.getElementById('joinForm').addEventListener('submit', async function(e)
       body: JSON.stringify({ name: name, phone: phone, birthday: bday, lang: LANG, offers: document.getElementById('foffers').checked, source: 'website' })
     });
     var data = await res.json();
-    if (!res.ok) throw new Error(data.error || 'Something went wrong');
+    if (!res.ok || !data.ok) { var ex = new Error(data.error || 'server'); ex.code = data.error || 'server'; throw ex; }
     document.getElementById('refCode').textContent = data.ref_code;
     document.getElementById('joinForm').style.display = 'none';
     document.getElementById('formNote').style.display = 'none';
     document.getElementById('successBox').style.display = 'block';
     setTimeout(function(){ if (window.ljHire) window.ljHire(true); }, 1400);
   } catch (err) {
-    errBox.textContent = LANG === 'ar'
-      ? 'حصل خطأ، حاول تاني كمان شوية.'
-      : 'Something went wrong — please try again in a moment.';
+    var M = {
+      phone: ['اكتب رقم موبايل مصري زي 01012345678، أو رقم من بره مصر بكود الدولة زي +971501234567.', 'Please enter an Egyptian mobile like 01012345678, or a number from outside Egypt with its country code, like +971501234567.'],
+      name: ['اكتب اسمك (حرفين على الأقل).', 'Please enter your name (at least 2 letters).'],
+      birthday: ['اختار تاريخ ميلادك. لازم تكون عندك ١٣ سنة أو أكتر.', 'Please pick your birthday. You need to be 13 or older.'],
+      wait: ['محاولات كتير في وقت قليل. استنى شوية وجرب تاني.', 'Too many tries in a short time. Please wait a little and try again.']
+    };
+    var m = M[err && err.code] || ['حصل خطأ في الاتصال، حاول تاني كمان شوية.', 'We couldn\'t reach our server. Please check your connection and try again.'];
+    errBox.textContent = LANG === 'ar' ? m[0] : m[1];
     errBox.style.display = 'block';
     btn.disabled = false;
   }
@@ -518,7 +540,6 @@ document.getElementById('joinForm').addEventListener('submit', async function(e)
   document.addEventListener('keydown',function(e){ if(e.key==='Escape' && m.classList.contains('open')) close(); });
   document.getElementById('hireApply').addEventListener('click',function(){ try{ localStorage.setItem(KEY,'1'); }catch(e){} });
   window.ljHire=function(auto){ if(auto && seen) return; seen=true; open(); };   // after sign-up once; the strip opens it any time
-  document.getElementById('hireStrip').addEventListener('click',function(){ window.ljHire(false); });
   if(q.get('hiring')==='1') setTimeout(open,800);
 })();
 </script>
