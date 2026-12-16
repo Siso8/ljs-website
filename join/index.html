@@ -471,7 +471,7 @@ document.getElementById('joinForm').addEventListener('submit', async function(e)
     var res = await fetch('https://ljs-api.said-3bf.workers.dev/join', {
       method: 'POST',
       headers: {'Content-Type':'application/json'},
-      body: JSON.stringify({ name: name, phone: phone, birthday: bday, lang: LANG, offers: document.getElementById('foffers').checked, source: 'website' })
+      body: JSON.stringify({ name: name, phone: phone, birthday: bday, lang: LANG, offers: document.getElementById('foffers').checked, source: ((new URLSearchParams(location.search).get('from') || '').replace(/[^a-z0-9-]/gi, '') ? 'qr-' + new URLSearchParams(location.search).get('from').replace(/[^a-z0-9-]/gi, '').slice(0, 16) : 'join-page') })
     });
     var data = await res.json();
     if (!res.ok || !data.ok) { var ex = new Error(data.error || 'server'); ex.code = data.error || 'server'; throw ex; }
