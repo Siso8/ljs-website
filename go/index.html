@@ -10,10 +10,10 @@
 /* One QR for every print. Where it sends people:
    1. In the restaurant (table tents, tray liners): always the web app, so people can order straight away, no download.
    2. Everywhere else, once the apps are in the stores: iPhone -> App Store, Android -> Google Play.
-   3. Otherwise by date: before opening -> the sign-up on the homepage; from opening day -> the web app.
+   3. Otherwise by date: before opening -> the sign-up page /join (nothing else on it); from opening day -> the web app.
    To switch the stores on, paste the store links below (leave '' while the app isn't public). */
 var OPENING_AT = Date.UTC(2027, 0, 13, 22, 0);   // 14 Jan 2027, midnight Alexandria time
-var BEFORE = '/#join';
+var BEFORE = '/join/';
 var AFTER = '/app/';
 var APP_STORE = '';     // e.g. 'https://apps.apple.com/app/id6836415769' once the iPhone app is public
 var PLAY_STORE = '';    // e.g. 'https://play.google.com/store/apps/details?id=...' once the Android app is public
