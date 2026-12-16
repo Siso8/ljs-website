@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LJ's — انضم للنادي · Join the club</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F4EBD9">
+<meta name="description" content="سماش برجر وفراخ مقلية سبايسي من لندن، قريباً في الإسكندرية. انضم لنادي LJ's قبل الافتتاح وخد خصم ٢٠٪ على أول طلب.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LJ's Burger &amp; Hot Chicken">
+<meta property="og:title" content="LJ's Burger &amp; Hot Chicken — قريباً في الإسكندرية">
+<meta property="og:description" content="سماش برجر وفراخ مقلية سبايسي من لندن. انضم لنادي LJ's قبل الافتتاح وخد خصم ٢٠٪ على أول طلب.">
+<meta property="og:url" content="https://www.ljsburger.com/join/">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:image" content="https://www.ljsburger.com/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LJ's — Created in London. Smashed in Alexandria. Coming soon.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titan+One&family=Lalezar&family=Cairo:wght@400;600;700;800&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --hh:88px; --orange:#F04E23; --char:#1F1F1F; --char2:#141312; --cream:#F4EBD9; --paper:#FBF7EE;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --disp:'Titan One','Lalezar',system-ui,sans-serif; --sans:'Lexend','Cairo',system-ui,sans-serif;
+  --ink:#B9360E; --btn:#D83D16; --muted:rgba(31,31,31,.68);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--cream);color:var(--char);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.en{font-family:var(--sans)}
+.disp{font-family:var(--disp);letter-spacing:0}
+body.en .disp{font-family:var(--disp);letter-spacing:-.01em}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+
+/* ===== HEADER ===== */
+header{position:sticky;top:0;z-index:50;background:rgba(244,235,217,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(31,31,31,.1)}
+.hbar{display:flex;align-items:center;justify-content:space-between;height:var(--hh);max-width:720px;margin:0 auto;padding:0 22px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand{gap:12px;min-width:0}
+.brand svg{height:56px;width:auto;flex-shrink:0;color:var(--orange)}
+.brand span{font-family:var(--disp);font-size:17px;line-height:1.15;color:var(--char);white-space:nowrap}
+body.en .brand span{font-family:var(--disp);font-size:14px;line-height:1.15}
+.lang{display:flex;gap:4px;background:rgba(31,31,31,.06);border-radius:999px;padding:3px}
+.lang button{background:none;border:0;font-family:var(--sans);font-weight:700;font-size:13px;padding:8px 14px;min-width:44px;min-height:36px;border-radius:999px;cursor:pointer;color:rgba(31,31,31,.65)}
+.lang button.on{background:var(--char);color:#fff}
+
+/* ===== HERO ===== */
+.hero{position:relative;display:flex;justify-content:center;height:min(calc(100vh - var(--hh)),calc(100vw * 16 / 9));height:min(calc(100svh - var(--hh)),calc(100vw * 16 / 9));overflow:hidden;background:var(--char2)}
+.vstage{position:relative;z-index:1;height:100%;aspect-ratio:9/16;flex-shrink:0}
+.vstage video{width:100%;height:100%;object-fit:cover;display:block}
+.ambient{position:absolute;inset:-8%;width:116%;height:116%;object-fit:cover;filter:blur(38px) saturate(1.15) brightness(.78);z-index:0;pointer-events:none}
+.scrolldown{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);z-index:2;color:rgba(244,235,217,.75);animation:bob 2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(7px)}}
+.pitch{padding:52px 0 44px;text-align:center;background:var(--char2)}
+.pitch .eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(244,235,217,.1);border:1px solid rgba(244,235,217,.25);border-radius:999px;padding:8px 18px;margin-bottom:22px}
+.pitch .eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 0 rgba(240,78,35,.6);animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(240,78,35,.55)}70%{box-shadow:0 0 0 7px rgba(240,78,35,0)}100%{box-shadow:0 0 0 0 rgba(240,78,35,0)}}
+.pitch .eyebrow span{font-family:var(--sans);font-weight:700;font-size:13px;letter-spacing:.06em;color:var(--cream)}
+.pitch h1{font-family:var(--disp);color:var(--cream);font-size:clamp(30px,8vw,46px);line-height:1.15;margin-bottom:14px}
+body.en .pitch h1{font-family:var(--disp);font-weight:400;line-height:1.05}
+.pitch h1 b{color:var(--orange)}
+.pitch p{color:rgba(244,235,217,.78);max-width:46ch;margin:0 auto 30px;font-size:16px}
+.soundbtn{position:absolute;bottom:24px;inset-inline-end:22px;width:46px;height:46px;border-radius:50%;background:rgba(20,19,18,.55);backdrop-filter:blur(6px);border:1.5px solid rgba(244,235,217,.35);display:grid;place-items:center;cursor:pointer;color:var(--cream);transition:.2s;z-index:3}
+.playOverlay{position:absolute;inset:0;width:100%;height:100%;background:rgba(20,19,18,.25);border:0;display:grid;place-items:center;cursor:pointer;z-index:1}
+.playOverlay svg{width:34px;height:34px;color:#fff;margin-inline-start:4px}
+.playOverlay::after{content:"";position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;background:rgba(240,78,35,.9);z-index:-1}
+.soundbtn:hover{background:rgba(240,78,35,.85);border-color:transparent}
+.soundbtn svg{width:19px;height:19px}
+.soundbtn.on{background:var(--orange);border-color:transparent;animation:none}
+.soundbtn:not(.on){animation:soundPulse 2.4s ease-in-out infinite}
+@keyframes soundPulse{0%,100%{box-shadow:0 0 0 0 rgba(240,78,35,.5)}50%{box-shadow:0 0 0 8px rgba(240,78,35,0)}}
+.pitch .cta{margin-top:10px;display:inline-flex;align-items:center;gap:10px;background:var(--btn);color:#fff;border:0;border-radius:999px;padding:16px 32px;font-family:var(--sans);font-weight:700;font-size:16px;cursor:pointer;transition:.25s}
+.pitch .cta:hover{background:var(--ink);transform:translateY(-2px)}
+[dir=rtl] .pitch .cta svg{transform:scaleX(-1)}
+
+/* ===== SECTION GENERIC ===== */
+.sec{padding:56px 0}
+.sec h2{font-family:var(--disp);font-size:clamp(26px,6vw,38px);text-align:center;margin-bottom:12px}
+body.en .sec h2{font-family:var(--disp);font-weight:400}
+.sec .lead{text-align:center;color:var(--muted);max-width:48ch;margin:0 auto 38px;font-size:16px}
+.sec .eyebrow2{text-align:center;color:var(--ink);font-family:var(--sans);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
+body.en .sec .eyebrow2{letter-spacing:.14em}
+
+/* ===== HOW IT WORKS ===== */
+.howit{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:10px}
+.howit .card{background:var(--paper);border:1px solid rgba(31,31,31,.08);border-radius:18px;padding:20px 14px;text-align:center}
+.howit .card .n{font-family:var(--disp);color:var(--orange);font-size:26px;margin-bottom:8px}
+.howit .card p{font-size:14px;color:var(--muted);line-height:1.5}
+body.en .howit .card p{font-size:13px}
+.howit .card b{display:block;font-size:15px;color:var(--char);margin-bottom:4px}
+
+/* ===== TIERS ===== */
+.tiers{display:flex;flex-direction:column;gap:14px}
+.tier{background:var(--paper);border:1.5px solid rgba(31,31,31,.1);border-radius:20px;padding:22px 24px;position:relative;overflow:hidden}
+.tier.legend{border-color:var(--orange);background:linear-gradient(135deg,rgba(240,78,35,.07),var(--paper) 60%)}
+.tier__top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.tier__name{display:flex;align-items:center;gap:10px}
+.tier__name b{font-family:var(--disp);font-size:21px;color:var(--char)}
+body.en .tier__name b{font-family:var(--disp);font-weight:400;font-size:19px}
+.tier.legend .tier__name b{color:var(--orange)}
+.tier__unlock{font-family:var(--sans);font-size:13px;font-weight:700;color:var(--muted);text-align:center}
+body.en .tier__unlock{font-size:12px}
+.tier__rate{display:inline-block;background:var(--char);color:var(--cream);font-family:var(--sans);font-weight:700;font-size:13px;padding:5px 12px;border-radius:999px;margin-bottom:12px}
+.tier.legend .tier__rate{background:var(--ink)}
+body.en .tier__rate{font-size:12px}
+.tier__perks{font-size:15px;color:rgba(31,31,31,.78);line-height:1.7}
+body.en .tier__perks{font-size:14px}
+
+/* ===== BIRTHDAY CALLOUT ===== */
+.birthday{background:var(--char);color:var(--cream);border-radius:22px;padding:34px 26px;text-align:center;margin-top:14px}
+.birthday svg{width:46px;height:46px;color:var(--orange);margin:0 auto 14px}
+.birthday h3{font-family:var(--disp);font-size:24px;margin-bottom:10px}
+body.en .birthday h3{font-family:var(--disp);font-weight:400}
+.birthday p{color:rgba(244,235,217,.8);font-size:15px;max-width:40ch;margin:0 auto}
+.birthday b{color:var(--orange)}
+
+/* ===== FOUNDING MEMBER BANNER ===== */
+.founding{background:linear-gradient(135deg,var(--btn),var(--ink));border-radius:22px;padding:30px 24px;color:#fff;text-align:center;margin-top:14px}
+.sec.tight{padding-top:0}
+.sec.tight-b{padding-bottom:0}
+.founding .tag{font-family:var(--sans);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;opacity:.92;margin-bottom:10px;display:block}
+.founding h3{font-family:var(--disp);font-size:23px;margin-bottom:10px}
+body.en .founding h3{font-family:var(--disp);font-weight:400}
+.founding p{font-size:15px;max-width:42ch;margin:0 auto}
+
+/* ===== SIGNUP FORM ===== */
+#join{background:var(--char2)}
+#join h2{color:var(--cream)}
+#join .lead{color:rgba(244,235,217,.65)}
+.formcard{background:var(--paper);border-radius:24px;padding:30px 26px;max-width:420px;margin:0 auto}
+.field{margin-bottom:16px}
+.field label{display:block;font-family:var(--sans);font-weight:600;font-size:14px;color:var(--muted);margin-bottom:7px}
+body.en .field label{font-size:13px}
+.field input,.field select{width:100%;border:1.5px solid rgba(31,31,31,.15);border-radius:12px;padding:13px 16px;font-family:var(--sans);font-size:16px;background:#fff;color:var(--char);outline:none;transition:.2s}
+.field select{padding:13px 6px;appearance:auto}
+.dob{display:grid;grid-template-columns:1.15fr 1.45fr 1.2fr;gap:8px}
+#fphone{direction:ltr}
+[dir=rtl] #fphone{text-align:right}
+body.en .field input{font-family:var(--sans)}
+.field input:focus,.field select:focus{border-color:var(--orange)}
+.submit{width:100%;background:var(--btn);color:#fff;border:0;border-radius:999px;padding:16px;font-family:var(--sans);font-weight:700;font-size:16px;cursor:pointer;margin-top:6px;transition:.25s}
+.submit:hover{background:var(--ink)}
+.submit:disabled{opacity:.6;cursor:wait}
+.optin{display:flex;align-items:center;gap:10px;font-size:14px;margin:2px 0 10px;cursor:pointer}
+.optin input{width:18px;height:18px;margin:0;accent-color:#F04E23;flex:none}
+.consent{font-size:13px;color:var(--muted);margin:0 0 14px}
+.consent a{color:inherit;text-decoration:underline}
+.formnote{text-align:center;font-size:13px;color:var(--muted);margin-top:14px}
+.err{display:none;background:#fde8e4;color:#b2340a;border-radius:10px;padding:12px 14px;font-size:14px;margin-bottom:14px}
+.success{display:none;text-align:center}
+.success svg{width:56px;height:56px;color:var(--orange);margin:0 auto 16px}
+.success h3{font-family:var(--disp);font-size:22px;margin-bottom:10px}
+body.en .success h3{font-family:var(--disp);font-weight:400}
+.success p{font-size:15px;color:var(--muted);margin-bottom:6px}
+.success .ref{font-family:var(--sans);font-weight:700;color:var(--orange);font-size:18px;letter-spacing:.04em;margin:12px 0}
+
+/* ===== FOOTER ===== */
+footer{background:var(--char2);color:rgba(244,235,217,.65);padding:40px 0 30px;text-align:center}
+footer .word{color:var(--orange);display:flex;justify-content:center;margin-bottom:10px}
+footer .word svg{height:52px;width:auto}
+body.en footer .word{font-family:var(--disp);font-weight:400}
+footer .social{display:flex;justify-content:center;gap:12px;margin:18px 0}
+footer .social a{width:38px;height:38px;border-radius:50%;border:1px solid rgba(244,235,217,.2);display:grid;place-items:center}
+footer .social svg{width:16px;height:16px}
+footer small{font-size:13px;letter-spacing:.02em;display:block;margin-top:10px}
+body.en footer small{font-size:12px}
+
+@media(min-width:720px){
+  .tiers{display:grid;grid-template-columns:repeat(2,1fr)}
+}
+/* balanced line breaks: no single word left alone */
+h1,h2,h3,.sec .lead,.pitch p,.birthday p,.founding p,.tier__perks{text-wrap:balance}
+/* phones: logo only in the header */
+@media(max-width:519px){.brand span{display:none}}
+/* laptops and up: wider and larger */
+@media(min-width:1024px){
+  .wrap,.hbar{max-width:900px}
+  .pitch p,.sec .lead{font-size:18px}
+  .howit .card p,body.en .howit .card p{font-size:15px}
+  .howit .card b{font-size:17px}
+  .tier__perks,body.en .tier__perks{font-size:16px}
+  .birthday p,.founding p{font-size:17px}
+  .tier{padding:26px 28px}
+  .formcard{max-width:460px}
+}
+
+
+/* TEASER_17DEC: categories only until opening */
+.teaser{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:18px}
+.tz{position:relative;min-height:108px;border-radius:20px;padding:16px 16px 14px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.tz::after{content:"?";position:absolute;right:-6px;bottom:-26px;font-family:var(--disp);font-size:120px;line-height:1;opacity:.08}
+html[dir=rtl] .tz::after{right:auto;left:-6px}
+.tz b{position:relative;font-family:var(--disp);font-weight:400;font-size:20px;line-height:1.1}
+.tz i{position:relative;font-style:normal;font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;opacity:.85}
+.tz.o{background:var(--orange);color:#fff}.tz.k{background:var(--char);color:var(--cream)}.tz.c{background:var(--cream);color:var(--char);border:1px solid rgba(31,31,31,.12)}
+/* build 8: menu and where */
+.menu8{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-top:18px}
+.mcat{background:rgba(255,255,255,.06);border:1px solid rgba(127,127,127,.25);border-radius:18px;padding:14px 16px}
+.mcat h3{margin:0 0 8px;font-size:17px}
+.mcat ul{list-style:none;margin:0;padding:0}
+.mcat li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px dashed rgba(127,127,127,.25);font-size:14.5px}
+.mcat li:last-child{border-bottom:0}
+.mcat .pr{white-space:nowrap;font-weight:700;direction:ltr}
+.mcat s{opacity:.5;font-weight:400;margin-inline-end:4px}
+html[lang=ar] [data-mc=en],html[lang=en] [data-mc=ar]{display:none}
+.where8{margin-top:18px;line-height:1.7}
+.where8 a{color:inherit;font-weight:700}
+.tip8{opacity:.8;font-size:14px}
+
+/* no selecting or long-press saving (forms still work) */
+html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea,select,[contenteditable]{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
+img,svg,video{-webkit-user-drag:none;user-drag:none}
+
+/* ===== HIRING POP-UP (16 Dec) ===== */
+.hire{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(20,19,18,.62);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.hire.open{display:flex;animation:hireFade .35s var(--ease)}
+.hire-card{position:relative;width:100%;max-width:420px;max-height:calc(100svh - 36px);overflow:auto;background:var(--cream);border-radius:26px;box-shadow:0 24px 60px rgba(0,0,0,.35);text-align:center;animation:hireUp .5s var(--ease)}
+.hire-card img{width:100%;height:auto;aspect-ratio:1000/779;object-fit:cover;border-radius:26px 26px 0 0}
+.hire-body{padding:18px 22px 22px}
+.hire-tag{display:inline-block;background:var(--orange);color:var(--cream);font:700 12px/1 var(--sans);letter-spacing:.08em;padding:7px 12px;border-radius:999px;margin-bottom:10px}
+.hire-en{font-family:'Titan One',system-ui,sans-serif;font-size:30px;line-height:1.05;color:var(--char)}
+.hire-en small{display:block;font-family:'Lexend',system-ui,sans-serif;font-weight:700;font-size:15px;letter-spacing:.04em;color:var(--orange);margin-top:6px}
+.hire-ar{direction:rtl;font-family:'Lalezar','Cairo',system-ui,sans-serif;font-size:30px;line-height:1.25;color:var(--char);margin-top:14px}
+.hire-ar small{display:block;font-family:'Cairo',system-ui,sans-serif;font-weight:800;font-size:16px;color:var(--orange);margin-top:2px}
+.hire-go{display:block;margin-top:18px;background:var(--btn);color:#fff;font:700 16px/1.2 var(--sans);padding:15px 18px;border-radius:999px}
+.hire-go span{display:block;font-family:'Cairo',system-ui,sans-serif;font-weight:800;font-size:15px;margin-top:2px}
+.hire-later{margin-top:10px;background:none;border:0;font:600 14px/1.4 var(--sans);color:var(--muted);cursor:pointer;padding:8px 12px}
+.hire-card:focus{outline:none}
+.hire-x{position:absolute;top:12px;right:12px;width:40px;height:40px;border:0;border-radius:50%;background:rgba(20,19,18,.7);color:#fff;font-size:22px;line-height:40px;cursor:pointer}
+@keyframes hireFade{from{opacity:0}to{opacity:1}}
+@keyframes hireUp{from{opacity:0;transform:translateY(24px) scale(.97)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.hire.open,.hire-card{animation:none}}
+
+/* /join page */
+.jpitch{padding-top:calc(var(--hh) + 22px)!important;padding-bottom:6px!important}
+.jpitch h1{margin-bottom:6px}
+.hirestrip{display:flex;align-items:center;gap:12px;width:calc(100% - 32px);max-width:640px;margin:8px auto 28px;padding:14px 18px;border-radius:18px;background:var(--char);color:var(--cream);text-align:start;font:inherit;cursor:pointer}
+.hirestrip .hs{flex:1;display:flex;flex-direction:column;gap:3px}
+.hirestrip b{font-family:var(--disp);font-weight:400;font-size:17px;letter-spacing:.3px}
+.hirestrip small{font-size:13px;opacity:.8}
+.hirestrip i{font-style:normal;font-size:22px;color:var(--orange)}
+.jpitch + #join{padding-top:8px!important}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hbar">
+    <div class="brand">
+      <svg viewBox="0 0 200 128" fill="currentColor"><use href="#tmMini"/></svg>
+      <span data-i18n="brandname">إل جيز برجر وهوت تشيكن</span>
+    </div>
+    <div class="lang">
+      <button id="langAR" class="on" lang="ar" aria-label="العربية">ع</button>
+      <button id="langEN" lang="en" aria-label="English">EN</button>
+    </div>
+  </div>
+</header>
+
+<section class="pitch jpitch">
+  <div class="wrap">
+    <div class="eyebrow"><span class="dot"></span><span data-i18n="h.eyebrow">قريباً في الإسكندرية</span></div>
+    <h1 data-i18n="j.title">انضم لنادي <b>LJ's</b></h1>
+    <p data-i18n="j.sub">المحروسة فود كورت · الافتتاح ١٤ يناير ٢٠٢٧</p>
+  </div>
+</section>
+
+<section class="sec" id="join">
+  <div class="wrap">
+    <h2 data-i18n="join.title">يلا بينا</h2>
+    <p class="lead" data-i18n="join.lead">اسمك ورقمك وتاريخ ميلادك، وتبقى عضو مؤسس في نادي LJ's.</p>
+    <div class="formcard">
+      <div class="err" id="formErr"></div>
+      <form id="joinForm">
+        <div class="field"><label for="fname" data-i18n="join.name">الاسم</label><input id="fname" required autocomplete="name" placeholder="" data-i18n-ph="join.namePh"></div>
+        <div class="field"><label for="fphone" data-i18n="join.phone">رقم الموبايل</label><input id="fphone" required inputmode="tel" autocomplete="tel" dir="ltr" placeholder="+20 1xx xxx xxxx"></div>
+        <div class="field"><label for="fbd" data-i18n="join.bday">تاريخ الميلاد</label><div class="dob"><select id="fbd" required></select><select id="fbm" required></select><select id="fby" required></select></div></div>
+        <label class="optin"><input type="checkbox" id="foffers"><span data-i18n="join.offers">ابعتولي عروض LJ's</span></label>
+        <p class="consent" data-i18n="join.consent">بالانضمام انت موافق على <a href="/privacy/">سياسة الخصوصية</a>.</p>
+        <button class="submit" type="submit" id="submitBtn" data-i18n="join.submit">انضم للنادي</button>
+      </form>
+      <div class="success" id="successBox">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-4m5 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        <h3 data-i18n="join.okTitle">أهلاً بيك في النادي</h3>
+        <p data-i18n="join.okSub">انت دلوقتي عضو مؤسس. رقم عضويتك:</p>
+        <div class="ref" id="refCode">LJ-0000</div>
+        <p data-i18n="join.okNote">مستنيك خصم ٢٠٪ على أول طلب فوق ٣٠٠ جنيه.</p>
+      </div>
+      <div class="formnote" id="formNote" data-i18n="join.note">بياناتك محفوظة عندنا بس، مش هنبعتلك غير رسايل عن LJ's.</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec tight">
+  <div class="wrap">
+    <div class="founding">
+      <span class="tag" data-i18n="fm.tag">عضو مؤسس · قبل الافتتاح بس</span>
+      <h3 data-i18n="fm.title">انضم دلوقتي، قبل ما نفتح</h3>
+      <p data-i18n="fm.sub">لما تنضم قبل الافتتاح، بتاخد شارة "عضو مؤسس" معاك على طول، ونقط دبل في أول شهر بعد الافتتاح. وكل أعضاء النادي ليهم خصم ٢٠٪ على أول طلب فوق ٣٠٠ جنيه.</p>
+    </div>
+  </div>
+</section>
+
+
+
+
+<button class="hirestrip" type="button" id="hireStrip" dir="ltr"><span class="hs"><b>WE'RE HIRING · <span lang="ar">بنوظّف</span></b><small>All positions · <span lang="ar">كل الوظائف</span> · Apply</small></span><i>→</i></button>
+<footer>
+  <div class="wrap">
+    <div class="word"><svg viewBox="0 0 200 128" fill="currentColor" role="img" aria-label="LJ's"><use href="#tmMini"/></svg></div>
+    <div class="social">
+      <a href="https://www.instagram.com/ljsburger/" target="_blank" rel="noopener" aria-label="Instagram @ljsburger"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
+      <a href="#" aria-label="TikTok" style="display:none"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.4 2.2 1.9 3.7 4.1 3.9v2.9c-1.5.1-2.9-.4-4.1-1.2v6.6c0 3.3-2.7 5.8-5.9 5.6-3-.2-5.3-2.7-5.3-5.7 0-3.1 2.6-5.7 5.8-5.6v3c-1.5-.2-2.8.9-2.9 2.4-.1 1.5 1 2.8 2.5 2.9 1.5.1 2.8-1 2.9-2.5V3h2.9z"/></svg></a>
+    </div>
+    <small data-i18n="foot.copy">© ٢٠٢٦ إل جيز برجر وهوت تشيكن · الإسكندرية، مصر</small>
+  </div>
+</footer>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="tmMini" viewBox="120 156 200 128"><g transform="translate(120,155) scale(0.2835)"> <g> <path fill="currentColor" d="M237.05,331.48l-21.01,94.18c-2.53,11.35-12.6,19.42-24.22,19.42H36.76c-15.89,0-27.68-14.72-24.22-30.22l23.82-106.8,37.57-168.45,23.68-106.14c2.53-11.35,12.6-19.41,24.22-19.41h79.26c15.89,0,27.68,14.72,24.22,30.22l-21.27,95.33-32.35,145.03c-2.68,12.02,6.46,23.42,18.77,23.42h27.81c12.31,0,21.45,11.41,18.77,23.42Z"/> <path fill="currentColor" d="M483.54,14.06c15.89,0,27.68,14.72,24.22,30.22l-21.26,95.33-37.57,168.45-3.68,16.48c-15.71,70.44-78.21,120.54-150.39,120.54h-20.41c-15.89,0-27.68-14.72-24.22-30.22l20.47-91.75c1.96-8.79,9.76-15.05,18.77-15.05h0c17.14,0,31.98-11.89,35.71-28.62l23.41-104.64c4.6-17.12,1.43-23.42-18.77-23.42h-21.56c-15.89,0-27.68-14.72-24.22-30.22l19.5-87.68c2.53-11.35,12.6-19.41,24.22-19.41h155.79Z"/> </g> <path fill="currentColor" d="M609.55,206.39c-9.83-2.99-20.02-4.5-30.29-4.5-20.66,0-41.01,6.31-57.32,17.77-28.52,20.06-41.09,56.97-30.56,89.77,5.41,16.86,26.5,29.48,38.6,35.51,9.47,4.72,18.42,9.17,22.74,14.92.83,1.12,1.43,2.48,1.77,4.04,1.08,4.89-.28,11.47-3.46,16.75-2.18,3.63-5.91,4.98-9.98,3.62-4.48-1.49-4.85-4.46-3.71-12.55.13-.86.17-1.76.1-2.89-.45-6.21-5.94-11.08-12.48-11.08h-39.53c-9.96,0-18.37,7.47-19.15,17.01l-1.3,15.96c-1.29,20.82,12.7,40.07,34.81,47.91,12.25,4.33,24.79,6.44,38.67,6.44,4.63,0,9.4-.23,14.36-.7,39.23-3.72,69.2-30.17,76.38-67.39.93-4.86,1.58-9.49,1.92-13.77,3.35-41.85-21-53.12-42.49-63.06-10.13-4.68-20.6-9.52-25.8-17.41l-.13-.2c-1.19-2.29-1.17-9.42,1.34-14.9,1.59-3.5,3.79-5.6,6.54-6.26,2.55-.62,5.19-.17,6.75,1.16,1.89,1.6,2.49,4.35,1.99,9.18-.55,5.33-1.13,10.85,2.2,14.27,1.86,1.9,4.64,2.8,8.18,2.74l41.79-.1h.2c14.81-.58,16.25-16.97,17.11-26.75l.14-1.52c2.5-27.09-10.74-45.26-39.38-53.97Z"/> <path fill="currentColor" d="M693.51,92.37c0,8.4-8.73,15.33-11.19,22.91-2.55,7.86.35,18.57-4.41,25.12-4.81,6.61-15.93,7.13-22.54,11.94-6.54,4.76-10.45,15.2-18.31,17.75-7.58,2.46-16.85-3.61-25.25-3.61s-17.67,6.07-25.25,3.61c-7.86-2.55-11.77-12.99-18.31-17.75-6.61-4.81-17.73-5.33-22.54-11.94-4.76-6.54-1.85-17.26-4.41-25.12-2.46-7.58-11.19-14.51-11.19-22.91s8.73-15.33,11.19-22.91c2.55-7.86-.35-18.57,4.41-25.12,4.81-6.61,15.93-7.13,22.54-11.94,6.54-4.76,10.45-15.2,18.31-17.75,7.58-2.46,16.85,3.61,25.25,3.61s17.67-6.07,25.25-3.61c7.86,2.55,11.77,12.99,18.31,17.75,6.61,4.81,17.73,5.33,22.54,11.94,4.76,6.54,1.85,17.26,4.41,25.12,2.46,7.58,11.19,14.51,11.19,22.91Z"/> </g></symbol>
+</svg>
+
+<script>
+</script>
+<script>
+var I18N = {
+  ar: {
+    "j.title":"انضم لنادي <b>LJ's</b>", "j.sub":"المحروسة فود كورت · الافتتاح ١٤ يناير ٢٠٢٧",
+    brandname: "إل جيز برجر وهوت تشيكن",
+    "mn.eyebrow":"المنيو", "mn.title":"مفاجأة يوم الافتتاح", "mn.lead":"المنيو كامل والأسعار هنكشفها يوم الافتتاح، ١٤ يناير. انضم للنادي وتعرف قبل أي حد.",
+    "wh.title":"فين؟", "wh.place":"المحروسة فود كورت، الإسكندرية · افتتاح ١٤ يناير ٢٠٢٧ · المواعيد مع مواعيد الفود كورت", "wh.map":"افتح الخريطة", "wh.app":"اطلب من الأبلكيشن",
+    "wh.android":"عندك أندرويد؟ افتح ljsburger.com/app واختار \"إضافة للشاشة الرئيسية\"، ويشتغل زي الأبلكيشن.",
+
+    "h.eyebrow":"قريباً في الإسكندرية", "h.title":"بدأنا في لندن.<br>واتولدنا في <b>الإسكندرية.</b>",
+    "h.sub":"سماش برجر وفراخ مقلية سبايسي. انضم لنادي LJ's دلوقتي واحجز خصم أول طلب قبل ما نفتح.",
+    "h.cta":"انضم للنادي دلوقتي",
+    "how.eyebrow":"إزاي بيشتغل", "how.title":"نادي LJ's",
+    "how.lead":"عضوية واحدة، ونقاطك بتتجمع أوتوماتيك من أول طلب. اكسب نقاط، اترقّى، واستبدلها بأكل ببلاش.",
+    "how.n1":"١","how.c1b":"اكسب","how.c1p":"نقطة على كل ١٠٠ جنيه تصرفها",
+    "how.n2":"٢","how.c2b":"اترقّى","how.c2p":"كل ما تطلب أكتر، تترقّى لدرجة أعلى",
+    "how.n3":"٣","how.c3b":"استبدل","how.c3p":"كل مكافأة بنقاط على قد سعرها، وتستبدلها وقتما تحب",
+    "tiers.eyebrow":"الدرجات", "tiers.title":"كل ما تاكل أكتر، تاخد أكتر",
+    "tiers.lead":"درجتك على حسب اللي صرفته معانا في آخر ١٢ شهر، ولما توصل لدرجة بتفضل بتاعتك سنة على الأقل. والمكافآت بنفس عدد النقاط للكل.",
+    "t1.name":"سماش","t1.unlock":"من أول طلب","t1.rate":"نقطة / ١٠٠ جنيه","t1.perks":"خصم ٢٠٪ على أول طلب فوق ٣٠٠ جنيه (لحد ١٥٠ جنيه) · سيجنتشر سماش ببلاش في أسبوع عيد ميلادك · كل مكافآت النقاط",
+    "t2.name":"هوت","t2.unlock":"من ١٬٥٠٠ جنيه في السنة","t2.rate":"١٫٢٥ نقطة / ١٠٠ جنيه","t2.perks":"كل اللي فات، وكمان: صوص ببلاش مرة في الأسبوع",
+    "t3.name":"جولد","t3.unlock":"من ٥٬٠٠٠ جنيه في السنة","t3.rate":"١٫٥ نقطة / ١٠٠ جنيه","t3.perks":"كل اللي فات، وكمان: صوص ببلاش مع كل طلب · تجرّب الإصدارات المحدودة قبل الناس · خصم ١٠٪ على منتجات LJ's",
+    "bday.title":"في عيد ميلادك...", "bday.sub":"<b>سيجنتشر سماش ببلاش.</b> في أسبوع عيد ميلادك، في كل الدرجات.",
+    "fm.tag":"عضو مؤسس · قبل الافتتاح بس", "fm.title":"انضم دلوقتي، قبل ما نفتح",
+    "fm.sub":"لما تنضم قبل الافتتاح، بتاخد شارة \"عضو مؤسس\" معاك على طول، ونقط دبل في أول شهر بعد الافتتاح. وكل أعضاء النادي ليهم خصم ٢٠٪ على أول طلب فوق ٣٠٠ جنيه.",
+    "join.title":"يلا بينا", "join.lead":"اسمك ورقمك وتاريخ ميلادك، وتبقى عضو مؤسس في نادي LJ's.",
+    "join.name":"الاسم","join.namePh":"اسمك بالكامل","join.phone":"رقم الموبايل","join.bday":"تاريخ الميلاد","join.d":"اليوم","join.m":"الشهر","join.y":"السنة","a.sound":"الصوت","a.play":"تشغيل","doc.title":"LJ's Burger & Hot Chicken — انضم لنادي LJ's","join.submit":"انضم للنادي","join.offers":"ابعتولي عروض LJ's","join.consent":"بالانضمام انت موافق على <a href='/privacy/'>سياسة الخصوصية</a> و<a href='/terms/'>شروط نادي LJ's</a>.",
+    "join.okTitle":"أهلاً بيك في النادي","join.okSub":"انت دلوقتي عضو مؤسس. رقم عضويتك:","join.okNote":"مستنيك خصم ٢٠٪ على أول طلب فوق ٣٠٠ جنيه.",
+    "join.note":"بياناتك محفوظة عندنا بس، مش هنبعتلك غير رسايل عن LJ's.",
+    "foot.copy":"© ٢٠٢٦ إل جيز برجر وهوت تشيكن · الإسكندرية، مصر"
+  },
+  en: {
+    "mn.eyebrow":"The menu", "mn.title":"Revealed on opening day", "mn.lead":"The full menu and prices go live on 14 January. Join the club and you'll see it before anyone else.",
+    "wh.title":"Where?", "wh.place":"El Mahrousa Food Court, Alexandria · opening 14 January 2027 · open with the food court's hours", "wh.map":"Open the map", "wh.app":"Order in the app",
+    "wh.android":"On Android? Open ljsburger.com/app and choose \"Add to Home screen\": it works like an app.",
+    brandname: "LJ's Burger & Hot Chicken",
+    "h.eyebrow":"Opening soon in Alexandria", "h.title":"Created in London.<br>Smashed in <b>Alexandria.</b>",
+    "h.sub":"Smash burgers and hot chicken. Join LJ's Club now and lock in your first-order discount before we open.",
+    "h.cta":"Join the club now",
+    "how.eyebrow":"How it works", "how.title":"LJ's Club",
+    "how.lead":"One membership, earning automatically from your first order. Rack up points, climb tiers, redeem free food along the way.",
+    "how.n1":"1","how.c1b":"Earn","how.c1p":"1 point per 100 EGP spent",
+    "how.n2":"2","how.c2b":"Climb","how.c2p":"Order more, unlock higher tiers",
+    "how.n3":"3","how.c3b":"Redeem","how.c3p":"Every reward costs its menu price ÷ 5 in points. Swap any time",
+    "tiers.eyebrow":"Tiers", "tiers.title":"The more you eat, the more you get",
+    "tiers.lead":"Your tier follows what you've spent with us in the last 12 months, and once you reach a tier it's yours for at least a year. Rewards cost the same for everyone.",
+    "t1.name":"Smash","t1.unlock":"From your first order","t1.rate":"1 pt / 100 EGP","t1.perks":"20% off your first order over EGP 300 (up to EGP 150) · a free Signature Smash in your birthday week · every points reward",
+    "t2.name":"Hot","t2.unlock":"From 1,500 EGP a year","t2.rate":"1.25 pts / 100 EGP","t2.perks":"Everything above, plus: a free dip once a week",
+    "t3.name":"Gold","t3.unlock":"From 5,000 EGP a year","t3.rate":"1.5 pts / 100 EGP","t3.perks":"Everything above, plus: a free dip with every order · early access to limited drops · 10% off LJ's merch",
+    "bday.title":"On your birthday...", "bday.sub":"<b>A free Signature Smash.</b> In your birthday week, at every tier.",
+    "fm.tag":"Founding Member · before opening only", "fm.title":"Join now, before we open",
+    "fm.sub":"Join before we open and the Founding Member badge is yours for good, plus double points in our first month. And every member gets 20% off their first order over EGP 300.",
+    "join.title":"Let's do this", "join.lead":"Your name, number, and birthday — and you're a Founding Member of LJ's Club.",
+    "join.name":"Name","join.namePh":"Your full name","join.phone":"Phone number","join.bday":"Birthday","join.d":"Day","join.m":"Month","join.y":"Year","a.sound":"Sound","a.play":"Play","doc.title":"LJ's Burger & Hot Chicken — Join LJ's Club","join.submit":"Join the club","join.offers":"Send me LJ's offers","join.consent":"By joining, you agree to our <a href='/privacy/'>privacy policy</a> and <a href='/terms/'>LJ's Club terms</a>.",
+    "j.title":"Join <b>LJ's</b> Club", "j.sub":"El Mahrousa Food Court · opening 14 January 2027",
+    "join.okTitle":"Welcome to the club","join.okSub":"You're a Founding Member now. Your membership number:","join.okNote":"20% off your first order over EGP 300 is waiting for you.",
+    "join.note":"Your details stay with us — we'll only ever message you about LJ's.",
+    "foot.copy":"© 2026 LJ's Burger & Hot Chicken · Alexandria, Egypt"
+  }
+};
+var LANG = 'ar';
+function applyLang(l){
+  LANG = l;
+  var ar = l === 'ar';
+  document.documentElement.lang = ar ? 'ar' : 'en';
+  document.documentElement.dir = ar ? 'rtl' : 'ltr';
+  document.body.classList.toggle('en', !ar);
+  document.querySelectorAll('[data-i18n]').forEach(function(el){
+    var key = el.getAttribute('data-i18n');
+    if (I18N[l][key] != null) el.innerHTML = I18N[l][key];
+  });
+  document.querySelectorAll('[data-i18n-ph]').forEach(function(el){
+    var key = el.getAttribute('data-i18n-ph');
+    if (I18N[l][key] != null) el.placeholder = I18N[l][key];
+  });
+  document.getElementById('langAR').classList.toggle('on', ar);
+  document.getElementById('langEN').classList.toggle('on', !ar);
+  document.title = I18N[l]['doc.title'];
+  var sb = document.getElementById('soundBtn'); if (sb) sb.setAttribute('aria-label', I18N[l]['a.sound']);
+  var po = document.getElementById('playOverlay'); if (po) po.setAttribute('aria-label', I18N[l]['a.play']);
+  fillDob();
+  try { localStorage.setItem('lj-lang', l); } catch (e) {}
+}
+var MONTHS = {
+  ar: ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'],
+  en: ['January','February','March','April','May','June','July','August','September','October','November','December']
+};
+function num(n){ return LANG === 'ar' ? n.toLocaleString('ar-EG', {useGrouping:false}) : String(n); }
+function fillDob(){
+  var d = document.getElementById('fbd'), m = document.getElementById('fbm'), y = document.getElementById('fby');
+  var dv = d.value, mv = m.value, yv = y.value, i, top = new Date().getFullYear() - 13;
+  d.innerHTML = '<option value="">' + I18N[LANG]['join.d'] + '</option>';
+  for (i = 1; i <= 31; i++) d.innerHTML += '<option value="' + i + '">' + num(i) + '</option>';
+  m.innerHTML = '<option value="">' + I18N[LANG]['join.m'] + '</option>';
+  for (i = 0; i < 12; i++) m.innerHTML += '<option value="' + (i + 1) + '">' + MONTHS[LANG][i] + '</option>';
+  y.innerHTML = '<option value="">' + I18N[LANG]['join.y'] + '</option>';
+  for (i = top; i >= 1940; i--) y.innerHTML += '<option value="' + i + '">' + num(i) + '</option>';
+  d.value = dv; m.value = mv; y.value = yv;
+}
+document.getElementById('langAR').onclick = function(){ applyLang('ar'); };
+document.getElementById('langEN').onclick = function(){ applyLang('en'); };
+
+document.getElementById('joinForm').addEventListener('submit', async function(e){
+  e.preventDefault();
+  var btn = document.getElementById('submitBtn');
+  var errBox = document.getElementById('formErr');
+  errBox.style.display = 'none';
+  var name = document.getElementById('fname').value.trim();
+  var phone = document.getElementById('fphone').value.trim();
+  var dd = document.getElementById('fbd').value, mm = document.getElementById('fbm').value, yy = document.getElementById('fby').value;
+  var bday = (dd && mm && yy) ? yy + '-' + ('0' + mm).slice(-2) + '-' + ('0' + dd).slice(-2) : '';
+  if (!name || !phone || !bday) return;
+  btn.disabled = true;
+  try {
+    var res = await fetch('https://ljs-api.said-3bf.workers.dev/join', {
+      method: 'POST',
+      headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({ name: name, phone: phone, birthday: bday, lang: LANG, offers: document.getElementById('foffers').checked, source: 'website' })
+    });
+    var data = await res.json();
+    if (!res.ok) throw new Error(data.error || 'Something went wrong');
+    document.getElementById('refCode').textContent = data.ref_code;
+    document.getElementById('joinForm').style.display = 'none';
+    document.getElementById('formNote').style.display = 'none';
+    document.getElementById('successBox').style.display = 'block';
+    setTimeout(function(){ if (window.ljHire) window.ljHire(true); }, 1400);
+  } catch (err) {
+    errBox.textContent = LANG === 'ar'
+      ? 'حصل خطأ، حاول تاني كمان شوية.'
+      : 'Something went wrong — please try again in a moment.';
+    errBox.style.display = 'block';
+    btn.disabled = false;
+  }
+});
+
+(function(){
+  var q = (location.search.match(/[?&]lang=(ar|en)/) || [])[1], saved = null;
+  try { saved = localStorage.getItem('lj-lang'); } catch (e) {}
+  applyLang(q || (saved === 'en' ? 'en' : 'ar'));
+})();
+
+
+
+
+
+
+</script>
+
+<!-- Hiring pop-up (16 Dec): shown once to visitors who come from a QR code or to #join -->
+<div class="hire" id="hireModal" role="dialog" aria-modal="true" aria-labelledby="hireTitle" dir="ltr">
+  <div class="hire-card" tabindex="-1">
+    <button class="hire-x" type="button" aria-label="Close / إغلاق" data-hire-close>&times;</button>
+    <img src="/img/hiring.jpg" width="1000" height="779" alt="LJ's team in uniform" loading="lazy">
+    <div class="hire-body">
+      <div class="hire-tag">WE'RE HIRING · بنوظّف</div>
+      <div class="hire-en" id="hireTitle">JOIN OUR TEAM NOW<small>HIRING ALL POSITIONS</small></div>
+      <div class="hire-ar" lang="ar">انضم لفريقنا دلوقتي!&rlm;<small>بنوظّف في كل الوظائف</small></div>
+      <a class="hire-go" id="hireApply" href="mailto:said@ljsburger.com?subject=Job%20application%20%E2%80%94%20LJ's%20Alexandria">Apply now — email us<span lang="ar">قدّم دلوقتي — ابعتلنا إيميل</span></a>
+      <button class="hire-later" type="button" data-hire-close>Maybe later · بعدين</button>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var KEY='lj-hire-seen-1', m=document.getElementById('hireModal');
+  if(!m) return;
+  var fromQR=false, seen=false;
+  try{ fromQR=!!sessionStorage.getItem('lj-qr'); }catch(e){}
+  try{ seen=localStorage.getItem(KEY)==='1'; }catch(e){}
+  var q=new URLSearchParams(location.search);
+  if(q.get('hiring')==='1') seen=false;                      // ?hiring=1 always shows it (for testing / sharing)
+  var last=null;
+  function close(){
+    m.classList.remove('open'); document.body.style.overflow='';
+    try{ localStorage.setItem(KEY,'1'); }catch(e){}
+    if(last && last.focus) last.focus();
+  }
+  function open(){
+    last=document.activeElement; m.classList.add('open'); document.body.style.overflow='hidden';
+    var cd=m.querySelector('.hire-card'); if(cd) cd.focus({preventScroll:true});
+  }
+  m.addEventListener('click',function(e){ if(e.target===m || e.target.closest('[data-hire-close]')) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape' && m.classList.contains('open')) close(); });
+  document.getElementById('hireApply').addEventListener('click',function(){ try{ localStorage.setItem(KEY,'1'); }catch(e){} });
+  window.ljHire=function(auto){ if(auto && seen) return; seen=true; open(); };   // after sign-up once; the strip opens it any time
+  document.getElementById('hireStrip').addEventListener('click',function(){ window.ljHire(false); });
+  if(q.get('hiring')==='1') setTimeout(open,800);
+})();
+</script>
+</body>
+</html>
