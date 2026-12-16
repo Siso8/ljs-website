@@ -502,7 +502,10 @@ document.getElementById('joinForm').addEventListener('submit', async function(e)
   var errBox = document.getElementById('formErr');
   errBox.style.display = 'none';
   var name = document.getElementById('fname').value.trim();
-  var phone = document.getElementById('fphone').value.trim();
+  /* PHONEFIX_17DEC */
+  var phone = document.getElementById('fphone').value.trim().replace(/[\s().-]/g, '');
+  if (/^00[1-9]/.test(phone)) phone = '+' + phone.slice(2);                                  // 00971... -> +971...
+  else if (phone.charAt(0) !== '+' && !/^(0020|20|0)?1[0125]\d{8}$/.test(phone) && /^[1-9]\d{10,14}$/.test(phone)) phone = '+' + phone;   // 971585... -> +971585...
   var dd = document.getElementById('fbd').value, mm = document.getElementById('fbm').value, yy = document.getElementById('fby').value;
   var bday = (dd && mm && yy) ? yy + '-' + ('0' + mm).slice(-2) + '-' + ('0' + dd).slice(-2) : '';
   if (!name || !phone || !bday) return;
@@ -514,15 +517,20 @@ document.getElementById('joinForm').addEventListener('submit', async function(e)
       body: JSON.stringify({ name: name, phone: phone, birthday: bday, lang: LANG, offers: document.getElementById('foffers').checked, source: 'website' })
     });
     var data = await res.json();
-    if (!res.ok) throw new Error(data.error || 'Something went wrong');
+    if (!res.ok || !data.ok) { var ex = new Error(data.error || 'server'); ex.code = data.error || 'server'; throw ex; }
     document.getElementById('refCode').textContent = data.ref_code;
     document.getElementById('joinForm').style.display = 'none';
     document.getElementById('formNote').style.display = 'none';
     document.getElementById('successBox').style.display = 'block';
   } catch (err) {
-    errBox.textContent = LANG === 'ar'
-      ? 'حصل خطأ، حاول تاني كمان شوية.'
-      : 'Something went wrong — please try again in a moment.';
+    var M = {
+      phone: ['اكتب رقم موبايل مصري زي 01012345678، أو رقم من بره مصر بكود الدولة زي +971501234567.', 'Please enter an Egyptian mobile like 01012345678, or a number from outside Egypt with its country code, like +971501234567.'],
+      name: ['اكتب اسمك (حرفين على الأقل).', 'Please enter your name (at least 2 letters).'],
+      birthday: ['اختار تاريخ ميلادك. لازم تكون عندك ١٣ سنة أو أكتر.', 'Please pick your birthday. You need to be 13 or older.'],
+      wait: ['محاولات كتير في وقت قليل. استنى شوية وجرب تاني.', 'Too many tries in a short time. Please wait a little and try again.']
+    };
+    var m = M[err && err.code] || ['حصل خطأ في الاتصال، حاول تاني كمان شوية.', 'We couldn\'t reach our server. Please check your connection and try again.'];
+    errBox.textContent = LANG === 'ar' ? m[0] : m[1];
     errBox.style.display = 'block';
     btn.disabled = false;
   }
